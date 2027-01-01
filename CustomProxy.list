@@ -1,4 +1,5 @@
 # regular customlist
+
 DOMAIN-SUFFIX,cnbeta.com.tw
 DOMAIN-SUFFIX,cnbetacdn.com
 DOMAIN-SUFFIX,slack.com
@@ -14,8 +15,6 @@ DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,gptstore.ai
 DOMAIN-SUFFIX,xvideos-cdn.com
 DOMAIN-SUFFIX,wikipedia.org
-DOMAIN,upload.wikimedia.org
-DOMAIN,f-droid.org
 DOMAIN-SUFFIX,bybit.com
 DOMAIN-SUFFIX,bybit.biz
 DOMAIN-SUFFIX,bybit.org
@@ -30,3 +29,6 @@ DOMAIN-SUFFIX,c.gle
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,clau.de
+DOMAIN,upload.wikimedia.org
+DOMAIN,f-droid.org
+DOMAIN,api.ip.sb
